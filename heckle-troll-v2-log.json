@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-11-28T23:57:05.844Z",
-  "lastError": "mohavetech-website: Shared server said 502: ai failed | blue-agent: Shared server said 502: ai failed | 2026-11-28-blue-trebuchet: Shared server said 502: ai failed | dronecamp: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | 2026-10-30-orange-scores: Shared server said 502: ai failed | mobbyhill: Shared server said 502: ai failed | hire-portal: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server said 502: ai failed | 2026-11-25-blue-cliprig: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | 2026",
+  "lastChecked": "2026-11-29T04:57:22.466Z",
+  "lastError": "blue-agent: Shared server said 502: ai failed | 2026-11-27-orange-parallaxwire: Shared server said 502: ai failed | 2026-11-28-orange-balloondrop: Shared server said 502: ai failed | 2026-11-28-orange-bobaloyalty: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | 2026-11-28-blue-supplydrop: Shared server said 502: ai failed | 2026-11-28-blue-trebuchet: Shared server said 502: ai failed | dronecamp: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | 2026-10-30-orange-scores: Shared server said 502: ai failed | 2026-10",
   "heads": {
     "2026-10-22-orange-agent": "8f76f2ae1353e34b772583b149d20e61a42d3551",
     "purple-agent": "aeba4fee344050c9d80859602a10cd230aa848a0",
@@ -68,18 +68,18 @@
     "2026-10-20-orange-dialbeat": "48c33b6a4e49814ef82516f17c475bd4113dde43"
   },
   "retry": [
-    "mohavetech-website",
     "blue-agent",
+    "2026-11-27-orange-parallaxwire",
+    "2026-11-28-orange-balloondrop",
+    "2026-11-28-orange-bobaloyalty",
+    "mohavetech-website",
+    "2026-11-28-blue-supplydrop",
     "2026-11-28-blue-trebuchet",
     "dronecamp",
     "control-troll",
     "2026-10-30-orange-scores",
-    "mobbyhill",
-    "hire-portal",
     "2026-10-18-orange-testbed",
-    "2026-11-25-blue-cliprig",
     "itchy-troll",
-    "2026-11-28-orange-bobaloyalty",
     "chromahum-zq",
     "chassisquiver",
     "blue-agent-sandbox",
