@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-11-30T02:54:52.947Z",
-  "lastError": "blue-agent: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | field-twin: Shared server said 502: ai failed | field-twin-viridian: Shared server said 502: ai failed | field-twin-violet-api: Shared server said 502: ai failed | fatty-fart-pedal: Shared server said 502: ai failed | ether-wand: Shared server said 502: ai failed | ebutuoy-frontend: Shared server said 502: ai failed | coffee-autosi",
+  "lastChecked": "2026-11-30T12:32:03.516Z",
+  "lastError": "blue-agent: Shared server said 502: ai failed | mill-ionaire: Shared server said 502: ai failed | mobbyhill: Shared server said 502: ai failed | 2026-11-25-blue-cliprig: Shared server said 502: ai failed | 2026-11-27-blue-familytree: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | field-twin: Shared server said 502: ai failed | field-twin-viridian: Shared server said 502: ai failed | field-",
   "heads": {
     "2026-10-22-orange-agent": "8f76f2ae1353e34b772583b149d20e61a42d3551",
     "purple-agent": "aeba4fee344050c9d80859602a10cd230aa848a0",
@@ -69,6 +69,10 @@
   },
   "retry": [
     "blue-agent",
+    "mill-ionaire",
+    "mobbyhill",
+    "2026-11-25-blue-cliprig",
+    "2026-11-27-blue-familytree",
     "mohavetech-website",
     "control-troll",
     "2026-10-18-orange-testbed",
@@ -97,7 +101,6 @@
     "2026-10-22-orange-agent",
     "2026-10-20-orange-dialbeat",
     "pajamastan",
-    "mill-ionaire",
     "page-wide-pof",
     "tinewood-keys",
     "pixelmill",
