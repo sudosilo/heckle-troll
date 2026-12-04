@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-12-03T18:22:55.072Z",
-  "lastError": "2026-11-25-blue-manualrebuild: Shared server said 502: ai failed | 2026-12-03-green-espilo: Shared server said 502: ai failed | blue-agent: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | field-twin: Shared server said 502: ai failed | pajamastan-presentations: Shared server said 502: ai failed | 2026-12-02-purple-scopecontrol: Shared server said 502: ai failed | 2026-12-01-orange-goatswitc",
+  "lastChecked": "2026-12-04T09:45:50.651Z",
+  "lastError": "blue-agent: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | field-twin: Shared server said 502: ai failed | 2026-12-03-green-espilo: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | 2026-12-03-green-restarting: Shared server said 502: ai failed | 2026-12-03-snug-wars: GitHub 409 on /repos/sudosilo/2026-12-03-snug-wars/commits?sha=main&since=2026-12-03T17%3A22%3A55.072Z&per_page=30: {\"message\":\"Git Repository is empty.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#list-commits\",\"status\":\"409\"}",
   "heads": {
     "2026-10-22-orange-agent": "8f76f2ae1353e34b772583b149d20e61a42d3551",
     "purple-agent": "aeba4fee344050c9d80859602a10cd230aa848a0",
@@ -68,16 +68,17 @@
     "2026-10-20-orange-dialbeat": "48c33b6a4e49814ef82516f17c475bd4113dde43"
   },
   "retry": [
-    "2026-11-25-blue-manualrebuild",
-    "2026-12-03-green-espilo",
     "blue-agent",
-    "mohavetech-website",
-    "2026-10-18-orange-testbed",
     "control-troll",
-    "itchy-troll",
     "field-twin",
-    "pajamastan-presentations",
-    "2026-12-02-purple-scopecontrol",
+    "2026-12-03-green-espilo",
+    "mohavetech-website",
+    "2026-12-03-green-restarting",
+    "2026-12-03-snug-wars",
+    "2026-12-03-blue-printscout",
+    "2026-11-25-blue-manualrebuild",
+    "2026-10-18-orange-testbed",
+    "itchy-troll",
     "2026-12-01-orange-goatswitch",
     "2026-11-30-blue-tubedrop",
     "mill-ionaire",
