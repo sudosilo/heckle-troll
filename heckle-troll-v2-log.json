@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-12-05T01:07:19.862Z",
-  "lastError": "blue-agent: Shared server said 502: ai failed | 2026-11-25-blue-manualrebuild: Shared server said 502: ai failed | 2026-12-03-snug-wars: Shared server said 502: ai failed | 2026-12-04-blue-cydgame: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server said 502: ai failed | field-twin: Shared server said 502: ai failed | 2026-12-01-orange-goatswitch: GitHub 409 on /repos/sudosilo/2026-12-01-orange-goatswitch/commits?sh",
+  "lastChecked": "2026-12-05T08:57:35.415Z",
+  "lastError": "blue-agent: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | 2026-11-25-blue-manualrebuild: Shared server said 502: ai failed | 2026-12-03-snug-wars: Shared server said 502: ai failed | 2026-12-04-blue-cydgame: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server said 502: ai failed | field-twin: Shared server said 502: ai failed | 2026-12-01-orange-goatswitch: GitHub 409 on /repos/sudosilo/2026-12-01-orange-goatswitch/commits?sh",
   "heads": {
     "2026-10-22-orange-agent": "8f76f2ae1353e34b772583b149d20e61a42d3551",
     "purple-agent": "aeba4fee344050c9d80859602a10cd230aa848a0",
@@ -69,11 +69,11 @@
   },
   "retry": [
     "blue-agent",
+    "mohavetech-website",
+    "control-troll",
     "2026-11-25-blue-manualrebuild",
     "2026-12-03-snug-wars",
     "2026-12-04-blue-cydgame",
-    "mohavetech-website",
-    "control-troll",
     "itchy-troll",
     "2026-10-18-orange-testbed",
     "field-twin",
