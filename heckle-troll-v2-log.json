@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-12-07T02:42:51.617Z",
-  "lastError": "blue-agent: Shared server said 502: ai failed | field-twin: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | welcome-to-the-madness: Shared server said 502: ai failed | tractor-tool: Shared server said 502: ai failed | torque-converter: Shared server said 502: ai failed | tinewood-keys: Shared server said 502: ai failed | tickle-boxie: Shared server said 502: ai failed | tapperator: Shared server said 502: ai failed | synth: Shared server said 502: ai f",
+  "lastChecked": "2026-12-07T12:09:18.631Z",
+  "lastError": "blue-agent: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | 2026-12-06-orange-fairing: Shared server said 502: ai failed | field-twin: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | welcome-to-the-madness: Shared server said 502: ai failed | tractor-tool: Shared server said 502: ai failed | torque-converter: Shared server said 502: ai failed | tinewood-keys: Shared server said 502: ai failed | tickle-boxie: Shared server said 502: ai failed | tapperator: Shared s",
   "heads": {
     "2026-10-22-orange-agent": "8f76f2ae1353e34b772583b149d20e61a42d3551",
     "purple-agent": "aeba4fee344050c9d80859602a10cd230aa848a0",
@@ -69,9 +69,10 @@
   },
   "retry": [
     "blue-agent",
-    "field-twin",
     "mohavetech-website",
     "control-troll",
+    "2026-12-06-orange-fairing",
+    "field-twin",
     "itchy-troll",
     "welcome-to-the-madness",
     "tractor-tool",
