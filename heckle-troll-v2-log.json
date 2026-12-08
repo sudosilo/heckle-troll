@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-12-08T01:52:54.332Z",
-  "lastError": "blue-agent: Shared server said 502: ai failed | 2026-11-24-green-filecensus: Shared server said 502: ai failed | 2026-11-24-green-fleetindex: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | 2026-12-07-orange-voltmeter: Shared server said 502: ai failed | 2026-12-06-orange-fairing: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | field-twin: Shared server said 502: ai failed | sudosilo: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server sai",
+  "lastChecked": "2026-12-08T12:30:57.920Z",
+  "lastError": "blue-agent: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | 2026-11-24-green-filecensus: Shared server said 502: ai failed | 2026-11-24-green-fleetindex: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | field-twin: Shared server said 502: ai failed | sudosilo: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server said 502: ai failed | welcome-to-the-madness: Shared server said 502: ai failed | tractor-tool: Shared server said 502: ai failed |",
   "heads": {
     "2026-10-22-orange-agent": "8f76f2ae1353e34b772583b149d20e61a42d3551",
     "purple-agent": "aeba4fee344050c9d80859602a10cd230aa848a0",
@@ -69,13 +69,11 @@
   },
   "retry": [
     "blue-agent",
+    "mohavetech-website",
+    "control-troll",
     "2026-11-24-green-filecensus",
     "2026-11-24-green-fleetindex",
     "itchy-troll",
-    "control-troll",
-    "2026-12-07-orange-voltmeter",
-    "2026-12-06-orange-fairing",
-    "mohavetech-website",
     "field-twin",
     "sudosilo",
     "2026-10-18-orange-testbed",
@@ -123,7 +121,6 @@
     "anthropic-percentage-pop-up-game",
     "aliens-win",
     "2026-10-22-orange-agent",
-    "2026-10-20-orange-dialbeat",
     "mill-ionaire",
     "purple-agent",
     "sound-bender",
