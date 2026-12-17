@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-12-16T19:42:25.069Z",
-  "lastError": "blue-agent: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | sudosilo: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | 2026-12-13-blue-snowball: Shared server said 502: ai failed | steward-repo: Shared server said 502: ai failed | field-twin: Shared server said 502: ai failed | welcome-to-the-madness: Shared server said 502: ai failed | tractor-tool: Shared server said 502: ai failed | torque-converter:",
+  "lastChecked": "2026-12-17T01:06:18.803Z",
+  "lastError": "blue-agent: Shared server said 502: ai failed | 2026-12-16-orange-hmisim: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | steward-repo: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | 2026-12-13-orange-shirts: Shared server said 502: ai failed | sudosilo: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server said 502: ai failed | field-twin: Shared server said 502: ai failed | welcome-to-the-madness: Shared server said 502: ai failed | tract",
   "heads": {
     "2026-10-22-orange-agent": "8f76f2ae1353e34b772583b149d20e61a42d3551",
     "purple-agent": "aeba4fee344050c9d80859602a10cd230aa848a0",
@@ -69,13 +69,14 @@
   },
   "retry": [
     "blue-agent",
+    "2026-12-16-orange-hmisim",
     "control-troll",
+    "mohavetech-website",
+    "steward-repo",
     "itchy-troll",
+    "2026-12-13-orange-shirts",
     "sudosilo",
     "2026-10-18-orange-testbed",
-    "mohavetech-website",
-    "2026-12-13-blue-snowball",
-    "steward-repo",
     "field-twin",
     "welcome-to-the-madness",
     "tractor-tool",
