@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-12-17T22:44:19.865Z",
-  "lastError": "mohavetech-website: Shared server said 502: ai failed | 2026-12-17-blue-broadside: Shared server said 502: ai failed | blue-agent: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | 2026-12-17-orange-warp-speed: Shared server said 502: ai failed | 2026-12-17-orange-battleship: Shared server said 502: ai failed | 2026-12-09-blue-fartman: Shared server said 502: ai failed | steward-repo: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | sudosilo: Shared server sai",
+  "lastChecked": "2026-12-18T01:47:31.866Z",
+  "lastError": "ascend: Shared server said 502: ai failed | 2026-12-17-green-sound-library: Shared server said 502: ai failed | 2026-12-11-orange-rack-rot: Shared server said 502: ai failed | blue-agent: Shared server said 502: ai failed | 2026-12-17-orange-battleship: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | 2026-12-17-blue-broadside: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | steward-repo: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server said 502: ai failed | itchy-troll: Shared server ",
   "heads": {
     "2026-10-22-orange-agent": "8f76f2ae1353e34b772583b149d20e61a42d3551",
     "purple-agent": "aeba4fee344050c9d80859602a10cd230aa848a0",
@@ -68,13 +68,14 @@
     "2026-10-20-orange-dialbeat": "48c33b6a4e49814ef82516f17c475bd4113dde43"
   },
   "retry": [
+    "ascend",
+    "2026-12-17-green-sound-library",
+    "2026-12-11-orange-rack-rot",
+    "blue-agent",
+    "2026-12-17-orange-battleship",
     "mohavetech-website",
     "2026-12-17-blue-broadside",
-    "blue-agent",
     "control-troll",
-    "2026-12-17-orange-warp-speed",
-    "2026-12-17-orange-battleship",
-    "2026-12-09-blue-fartman",
     "steward-repo",
     "2026-10-18-orange-testbed",
     "itchy-troll",
