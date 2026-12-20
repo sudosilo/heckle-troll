@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-12-19T23:08:18.719Z",
-  "lastError": "2026-12-19-orange-catmosaic: GitHub 409 on /repos/sudosilo/2026-12-19-orange-catmosaic/commits?sha=main&since=2026-12-19T19%3A18%3A27.012Z&per_page=30: {\"message\":\"Git Repository is empty.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#list-commits\",\"status\":\"409\"} | 2026-12-19-blue-dogvanish: Shared server said 502: ai failed | blue-agent: Shared server said 502: ai failed | 2026-12-17-orange-dickdeck: Shared server said 502: ai failed | 2026-11-04-field-dispatch: Shared server said 502: ai failed | 2026-12-19-purple-notebrain: Shared server said 502: ai failed | 2026-12-1",
+  "lastChecked": "2026-12-20T01:50:48.506Z",
+  "lastError": "blue-agent: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | 2026-12-19-orange-tvwall: Shared server said 502: ai failed | 2026-12-13-orange-shirts: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | 2026-12-19-orange-catmosaic: GitHub 409 on /repos/sudosilo/2026-12-19-orange-catmosaic/commits?sha=main&since=2026-12-19T22%3A08%3A18.719Z&per_page=30: {\"message\":\"Git Repository is empty.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#list-commits\",\"status\":\"409\"} | 2026-12-19-blue-dogvanish: Shared",
   "heads": {
     "2026-10-22-orange-agent": "8f76f2ae1353e34b772583b149d20e61a42d3551",
     "purple-agent": "aeba4fee344050c9d80859602a10cd230aa848a0",
@@ -68,17 +68,13 @@
     "2026-10-20-orange-dialbeat": "48c33b6a4e49814ef82516f17c475bd4113dde43"
   },
   "retry": [
+    "blue-agent",
+    "mohavetech-website",
+    "2026-12-19-orange-tvwall",
+    "2026-12-13-orange-shirts",
+    "control-troll",
     "2026-12-19-orange-catmosaic",
     "2026-12-19-blue-dogvanish",
-    "blue-agent",
-    "2026-12-17-orange-dickdeck",
-    "2026-11-04-field-dispatch",
-    "2026-12-19-purple-notebrain",
-    "2026-12-19-green-apartment-complex-simulator",
-    "2026-12-13-orange-shirts",
-    "2026-12-19-orange-tvwall",
-    "mohavetech-website",
-    "control-troll",
     "2026-10-18-orange-testbed",
     "steward-repo",
     "itchy-troll",
