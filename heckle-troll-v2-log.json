@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-12-25T23:34:07.819Z",
-  "lastError": "2026-11-25-green-starfighter: Shared server said 502: ai failed | blue-agent: Shared server said 502: ai failed | 2026-12-23-purple-pajamastanradio: Shared server said 502: ai failed | 2026-12-01-orange-adserver: Shared server said 502: ai failed | 2026-12-24-blue-coldsoup: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | skyflow-orange: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | shared-server: Shared server said 502: ai failed | coffee-autosim: Shared server ",
+  "lastChecked": "2026-12-26T03:18:09.732Z",
+  "lastError": "2026-12-15-orange-zionstats: Shared server said 502: ai failed | blue-agent: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | 2026-11-25-blue-cliprig: Shared server said 502: ai failed | 2026-12-23-purple-pajamastanradio: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | 2026-12-11-orange-orehauler: Shared server said 502: ai failed | 2026-11-25-green-starfighter: Shared server said 502: ai failed | 2026-12-01-orange-adserver: Shared server said 502: ai failed | 2026-12-24-blue-coldsoup: Shared server said 502: ai ",
   "heads": {
     "2026-10-22-orange-agent": "8f76f2ae1353e34b772583b149d20e61a42d3551",
     "purple-agent": "aeba4fee344050c9d80859602a10cd230aa848a0",
@@ -68,15 +68,17 @@
     "2026-10-20-orange-dialbeat": "48c33b6a4e49814ef82516f17c475bd4113dde43"
   },
   "retry": [
-    "2026-11-25-green-starfighter",
+    "2026-12-15-orange-zionstats",
     "blue-agent",
+    "mohavetech-website",
+    "2026-11-25-blue-cliprig",
     "2026-12-23-purple-pajamastanradio",
+    "control-troll",
+    "2026-12-11-orange-orehauler",
+    "2026-11-25-green-starfighter",
     "2026-12-01-orange-adserver",
     "2026-12-24-blue-coldsoup",
     "itchy-troll",
-    "skyflow-orange",
-    "control-troll",
-    "mohavetech-website",
     "shared-server",
     "coffee-autosim",
     "sound-bender",
