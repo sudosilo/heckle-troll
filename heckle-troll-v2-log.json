@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-12-29T22:26:08.920Z",
-  "lastError": "blue-agent: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | steward-repo: Shared server said 502: ai failed | a-canticle-for-pajamastan: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server said 502: ai failed | beewars: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | 2026-12-28-orange-spinoff: Shared server said 502: ai failed | chromahum-zq: Shared server said 502: ai failed | stackloom-meta: Shared server said 502: ai failed | mohave-wtf",
+  "lastChecked": "2026-12-30T02:51:42.238Z",
+  "lastError": "blue-agent: Shared server said 502: ai failed | mohavetech-website: Shared server said 502: ai failed | control-troll: Shared server said 502: ai failed | steward-repo: Shared server said 502: ai failed | 2026-10-18-orange-testbed: Shared server said 502: ai failed | itchy-troll: Shared server said 502: ai failed | chromahum-zq: Shared server said 502: ai failed | stackloom-meta: Shared server said 502: ai failed | mohave-wtf: Shared server said 502: ai failed | sudosilo: Shared server said 502: ai failed | aliens-win: Shared server said 502: ai failed | axiom: Shared server said 502: ai faile",
   "heads": {
     "2026-10-22-orange-agent": "8f76f2ae1353e34b772583b149d20e61a42d3551",
     "purple-agent": "aeba4fee344050c9d80859602a10cd230aa848a0",
@@ -69,14 +69,11 @@
   },
   "retry": [
     "blue-agent",
-    "control-troll",
     "mohavetech-website",
+    "control-troll",
     "steward-repo",
-    "a-canticle-for-pajamastan",
     "2026-10-18-orange-testbed",
-    "beewars",
     "itchy-troll",
-    "2026-12-28-orange-spinoff",
     "chromahum-zq",
     "stackloom-meta",
     "mohave-wtf",
